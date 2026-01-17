@@ -1,0 +1,79 @@
+[
+  {
+    "id": "hello-world-flow",
+    "config": {
+      "src\\hello\\log-greeting.step.js": {
+        "x": 750,
+        "y": 43
+      },
+      "src\\hello\\hello-api.step.ts": {
+        "x": -18,
+        "y": -22
+      },
+      "src\\hello\\process_greeting_step.py": {
+        "x": 375,
+        "y": 196
+      }
+    }
+  },
+  {
+    "id": "hello-world-flow",
+    "config": {
+      "src/hello/log-greeting.step.js": {
+        "x": 409,
+        "y": 44
+      },
+      "src/hello/hello-api.step.ts": {
+        "x": -409,
+        "y": 0,
+        "sourceHandlePosition": "right"
+      },
+      "src/hello/process_greeting_step.py": {
+        "x": 0,
+        "y": 34,
+        "sourceHandlePosition": "right"
+      }
+    }
+  },
+  {
+    "id": "todo-management",
+    "config": {
+      "src\\events\\todos\\todo-analytics.step.ts": {
+        "x": -654,
+        "y": -37
+      },
+      "src\\events\\todos\\send-todo-notification.step.ts": {
+        "x": 30,
+        "y": 173
+      },
+      "src\\events\\todos\\process-todo-creation.step.ts": {
+        "x": 572,
+        "y": 843
+      },
+      "src\\events\\todos\\generate-daily-report.step.ts": {
+        "x": 622,
+        "y": 14
+      },
+      "src\\cron\\todos\\cleanup-and-analytics.step.ts": {
+        "x": -12,
+        "y": 503
+      },
+      "src\\api\\todos\\get-todos.step.ts": {
+        "x": 99,
+        "y": 996
+      },
+      "src\\api\\todos\\get-todo.step.ts": {
+        "x": 1129,
+        "y": 171
+      },
+      "src\\api\\todos\\delete-todo.step.ts": {
+        "x": 1426,
+        "y": -70
+      },
+      "src\\api\\todos\\create-todo.step.ts": {
+        "x": 1106,
+        "y": 1000
+      }
+    }
+  }
+]
